@@ -3,6 +3,15 @@
 Registro público das mudanças no sistema de marca e neste site.
 Formato: mais recente primeiro.
 
+## 2026-09-18 — Governança das foundations visuais
+
+- O sistema de marca passa a ter um processo dedicado de auditoria de
+  consistência: cores, tipografia, regras de dataviz e a paridade entre
+  o manual em português e em inglês são checadas contra o Manual de
+  Marca v2.0 e os arquivos-mestre da paleta, em vez de depender só de
+  revisão manual. É trabalho interno de governança — não muda nada
+  visível neste site.
+
 ## 2026-08-06 — Ajustes de layout e governança
 
 - Manual da Marca passa a abrir dentro da própria página (não mais em nova
