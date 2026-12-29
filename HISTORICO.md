@@ -13,9 +13,9 @@ Formato: mais recente primeiro.
   8 componentes e medidas de contraste.
 - Estado da seção: aprovado.
 
-## 2026-12-29 — Governança e contato sem selo de revisão
+## 2026-12-29 — Governança e contato aprovada
 
-- A seção Governança e contato deixa de exibir o selo "Em revisão". O texto
+- A seção Governança e contato passa de "Em revisão" para "Aprovado". O texto
   não mudou.
 
 ## 2026-09-18 — Governança das foundations visuais
