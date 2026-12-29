@@ -94,7 +94,7 @@
   /* --------------------------------------------------------------- nav -- */
   var SECOES = [
     { id: "logotipo",      rot: { pt: "Logotipo",   en: "Logo" } },
-    { id: "cores",         rot: { pt: "Cores",      en: "Colour" } },
+    { id: "cores",         rot: { pt: "Cores",      en: "Color" } },
     { id: "tipografia",    rot: { pt: "Tipografia", en: "Typography" } },
     { id: "parceiros",     rot: { pt: "Parceiros",  en: "Partners" } },
     { id: "manual",        rot: { pt: "Manual",     en: "Manual" } },

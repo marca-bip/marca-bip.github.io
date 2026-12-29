@@ -88,7 +88,7 @@ window.CONFIG = {
     titulo: { pt: "Logotipo", en: "Logo" },
     descricao: {
       pt: "Quatro assinaturas, cada uma com quatro versões. Use sempre a assinatura principal colorida; as demais existem para restrições de fundo, impressão ou espaço.",
-      en: "Four lockups, each in four versions. Always default to the primary colour lockup; the others exist for background, print or space constraints.",
+      en: "Four lockups, each in four versions. Always default to the primary color lockup; the others exist for background, print or space constraints.",
     },
 
     familias: [
@@ -131,14 +131,14 @@ window.CONFIG = {
     versoes: [
       {
         sufixo: "",
-        nome: { pt: "Colorida", en: "Colour" },
+        nome: { pt: "Colorida", en: "Color" },
         descricao: { pt: "Versão principal. Fundos claros.", en: "Primary version. Light backgrounds." },
         fundo: "claro",
       },
       {
         sufixo: "-mono-positivo",
         nome: { pt: "Monocromática positiva", en: "Monochrome positive" },
-        descricao: { pt: "Preto. Impressão em uma cor, fax, documentos.", en: "Black. One-colour printing, documents." },
+        descricao: { pt: "Preto. Impressão em uma cor, fax, documentos.", en: "Black. One-color printing, documents." },
         fundo: "claro",
       },
       {
@@ -149,8 +149,8 @@ window.CONFIG = {
       },
       {
         sufixo: "-negativo-color",
-        nome: { pt: "Negativa colorida", en: "Colour negative" },
-        descricao: { pt: "Para fundos coloridos da paleta.", en: "For coloured backgrounds from the palette." },
+        nome: { pt: "Negativa colorida", en: "Color negative" },
+        descricao: { pt: "Para fundos coloridos da paleta.", en: "For colored backgrounds from the palette." },
         fundo: "azul",
       },
     ],
@@ -183,7 +183,7 @@ window.CONFIG = {
     usosIncorretos: {
       titulo: { pt: "Usos incorretos", en: "Incorrect uses" },
       itens: [
-        { pt: "Não altere a cor. Use as cores da paleta.", en: "Do not change the colours. Use the palette." },
+        { pt: "Não altere a cor. Use as cores da paleta.", en: "Do not change the colors. Use the palette." },
         { pt: "Não gire o logotipo.", en: "Do not rotate the logo." },
         { pt: "Não corte o logotipo.", en: "Do not crop the logo." },
         { pt: "Não altere a opacidade.", en: "Do not change the opacity." },
@@ -241,10 +241,10 @@ window.CONFIG = {
   cores: {
     estado: "aprovado",
     atualizadoEm: "2026-07-23",
-    titulo: { pt: "Cores", en: "Colour" },
+    titulo: { pt: "Cores", en: "Color" },
     descricao: {
       pt: "Três cores institucionais, cada uma expandida em dez tons. Os tons 500 são as cores oficiais da marca.",
-      en: "Three institutional colours, each expanded into ten tones. The 500 tones are the official brand colours.",
+      en: "Three institutional colors, each expanded into ten tones. The 500 tones are the official brand colors.",
     },
 
     institucionais: [
@@ -253,7 +253,7 @@ window.CONFIG = {
         hex: "#012169", rgb: "1 · 33 · 105", cmyk: "99 · 69 · 0 · 59", token: "blue-500",
         uso: {
           pt: "Cor estrutural da marca: logotipo, títulos e fundos institucionais.",
-          en: "The brand's structural colour: logo, headings and institutional backgrounds.",
+          en: "The brand's structural color: logo, headings and institutional backgrounds.",
         },
       },
       {
@@ -269,7 +269,7 @@ window.CONFIG = {
         hex: "#FEDD00", rgb: "254 · 221 · 0", cmyk: "0 · 13 · 100 · 0", token: "yellow-500",
         uso: {
           pt: "Energia e inovação. Uso pontual, como cor de acento.",
-          en: "Energy and innovation. Sparing use, as an accent colour.",
+          en: "Energy and innovation. Sparing use, as an accent color.",
         },
       },
       {
@@ -383,7 +383,7 @@ window.CONFIG = {
       },
       {
         pt: "A marca BIP deve estar alinhada ao centro da palavra “BRASIL”.",
-        en: "The BIP mark must be aligned to the centre of the word “BRASIL”.",
+        en: "The BIP mark must be aligned to the center of the word “BRASIL”.",
       },
       {
         pt: "Mantenha margem de pelo menos 2x de distância entre as marcas.",

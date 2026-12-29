@@ -3,6 +3,11 @@
 Registro público das mudanças no sistema de marca e neste site.
 Formato: mais recente primeiro.
 
+## 2026-12-29 — Inglês americano
+
+- Os textos em inglês da página principal passam para a grafia americana
+  ("color", "center"), a mesma do Design System e do site BIP COP31.
+
 ## 2026-12-29 — Botão "Voltar ao topo"
 
 - Um botão flutuante no canto inferior direito leva ao topo da página. Aparece
