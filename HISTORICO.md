@@ -3,6 +3,16 @@
 Registro público das mudanças no sistema de marca e neste site.
 Formato: mais recente primeiro.
 
+## 2026-12-29 — Design System publicado
+
+- A seção Design System deixa de mostrar só uma previsão: ganha texto de
+  apresentação e o botão "Abrir o Design System completo", na mesma
+  hierarquia do Manual da Marca.
+- A página completa abre dentro do próprio site, em português e inglês, e
+  documenta a biblioteca do Figma: cores, tipografia, espaço e forma,
+  8 componentes e medidas de contraste.
+- Estado da seção: em revisão.
+
 ## 2026-09-18 — Governança das foundations visuais
 
 - O sistema de marca passa a ter um processo dedicado de auditoria de

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Design System BIP</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="../assets/favicon/favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="capa" id="inicio" data-slot="capa"></header>
+  <div class="grade">
+    <nav class="indice" data-slot="indice"></nav>
+    <main data-slot="conteudo"></main>
+  </div>
+  <div class="toast" data-slot="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

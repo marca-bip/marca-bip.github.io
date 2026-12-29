@@ -18,7 +18,7 @@ window.CONFIG = {
 
   site: {
     versaoMarca: "2.0",
-    atualizadoEm: "2026-07-24",
+    atualizadoEm: "2026-12-29",
     // Enquanto true, o site pede aos buscadores para não indexá-lo.
     // Trocar para false quando o Secretariado aprovar a publicação oficial.
     naoIndexar: true,
@@ -34,6 +34,7 @@ window.CONFIG = {
     copiarHex: { pt: "Clique para copiar o HEX", en: "Click to copy the HEX" },
     atualizadoEm: { pt: "Atualizado em", en: "Updated" },
     verManual: { pt: "Abrir o manual completo", en: "Open the full manual" },
+    verDesignSystem: { pt: "Abrir o Design System completo", en: "Open the full Design System" },
     voltarManual: { pt: "← Voltar", en: "← Back" },
     irParaTopo: { pt: "Voltar ao topo", en: "Back to top" },
     trocarIdioma: { pt: "English", en: "Português" },
@@ -476,14 +477,24 @@ window.CONFIG = {
   /* ---------------------------------------------------------------------
      8. Design System
      --------------------------------------------------------------------- */
+  // O conteúdo da página completa fica em design-system/config.js.
   designSystem: {
-    estado: "em-construcao",
-    atualizadoEm: "2026-07-24",
-    previsao: { pt: "Previsão: 3º trimestre de 2026", en: "Expected: Q3 2026" },
+    estado: "em-revisao",
+    atualizadoEm: "2026-12-29",
     titulo: { pt: "Design System", en: "Design System" },
     descricao: {
-      pt: "Tokens, componentes e regras de acessibilidade para produtos digitais da BIP. Em construção — as escalas tonais desta página são a base dos tokens.",
-      en: "Tokens, components and accessibility rules for BIP digital products. In progress — the tonal scales on this page are the basis of the tokens.",
+      pt: "O Manual define a marca; o Design System leva essas regras para as telas. Ele reúne as cores, a tipografia, os espaços e os componentes que sites e produtos digitais da BIP usam, para que todos falem com a mesma imagem.",
+      en: "The Manual defines the brand; the Design System takes those rules to the screen. It brings together the colors, typography, spacing and components that BIP websites and digital products use, so that they all share the same image.",
+    },
+    cartaoTitulo: { pt: "Design System BIP", en: "BIP Design System" },
+    cartaoMeta: { pt: "Dezembro de 2026", en: "December 2026" },
+    cartaoTexto: {
+      pt: "A documentação completa: 128 variáveis de cor, espaço e forma, 16 estilos de texto e 8 componentes, com as regras de uso e as medidas de contraste.",
+      en: "The complete documentation: 128 variables for color, space and shape, 16 text styles and 8 components, with usage rules and contrast measurements.",
+    },
+    html: {
+      pt: "design-system/index.html?lang=pt",
+      en: "design-system/index.html?lang=en",
     },
   },
 

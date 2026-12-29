@@ -37,7 +37,8 @@ com `Cmd + Shift + R`.
 
 Todo o conteúdo do site vive num único arquivo: **`js/config.js`**. Título,
 descrição, código de cor, nome de arquivo, texto de governança — tudo.
-Você nunca precisa editar o HTML.
+Você nunca precisa editar o HTML. A exceção é a página completa do Design
+System, que tem o próprio arquivo: `design-system/config.js`.
 
 ### Para editar
 

@@ -351,52 +351,64 @@
     );
   }
 
-  /* ------------------------------------------------- manual em tela cheia -- */
-  // "Abrir o manual completo" não sai da página: troca o corpo pelo iframe
-  // do manual, mantendo o cabeçalho fixo para navegar de volta às seções.
-  function renderManualViewer() {
+  /* --------------------------------------------- documentos em tela cheia -- */
+  // "Abrir o manual completo" e "Abrir o Design System completo" não saem da
+  // página: trocam o corpo por um iframe com o documento, mantendo o cabeçalho
+  // fixo para navegar de volta às seções. Chave = hash que abre o documento.
+  var DOCUMENTOS = {
+    "manual-completo":        { bloco: C.manual,       voltar: "manual" },
+    "design-system-completo": { bloco: C.designSystem, voltar: "design-system" }
+  };
+
+  function renderBarraDocumento(doc) {
     set("manualBarra",
-      '<a class="manual-completo__voltar" href="#manual" aria-label="' + esc(t(C.ui.voltarManual).replace(/^[←\s]+/, "")) + '">' +
+      '<a class="manual-completo__voltar" href="#' + doc.voltar + '" aria-label="' + esc(t(C.ui.voltarManual).replace(/^[←\s]+/, "")) + '">' +
         '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
       "</a>" +
-      '<span class="manual-completo__titulo">' + esc(t(C.manual.titulo)) + "</span>"
+      '<span class="manual-completo__titulo">' + esc(t(doc.bloco.titulo)) + "</span>"
     );
   }
 
-  function manualEstaAberto() {
-    return location.hash.slice(1) === "manual-completo";
-  }
-
-  function sincronizarManual() {
+  function sincronizarDocumento() {
     var viewer = $("manualViewer");
     var frame = document.querySelector(".manual-completo__frame");
     if (!viewer || !frame) return;
 
-    if (manualEstaAberto()) {
-      var src = t(C.manual.html);
-      if (frame.getAttribute("src") !== src) frame.setAttribute("src", src);
-      frame.setAttribute("title", t(C.manual.titulo));
+    var doc = DOCUMENTOS[location.hash.slice(1)];
+    if (doc) {
+      renderBarraDocumento(doc);
+      var src = t(doc.bloco.html);
+      if (frame.getAttribute("src") !== src) {
+        // Um iframe novo, e não só um src novo: trocar o src empilha uma
+        // entrada no histórico e o "voltar" do navegador deixa de funcionar.
+        var novo = frame.cloneNode(false);
+        novo.setAttribute("src", src);
+        frame.replaceWith(novo);
+        frame = novo;
+      }
+      frame.setAttribute("title", t(doc.bloco.titulo));
       document.querySelector(".hero").hidden = true;
       document.querySelector(".corpo").hidden = true;
       document.querySelector(".rodape").hidden = true;
       viewer.hidden = false;
+      window.scrollTo(0, 0);
     } else {
       var estavaAberto = !viewer.hidden;
       viewer.hidden = true;
       document.querySelector(".hero").hidden = false;
       document.querySelector(".corpo").hidden = false;
       document.querySelector(".rodape").hidden = false;
-      // Enquanto o manual estava aberto, o alvo do hash ficou com display:none
-      // e o navegador não conseguiu rolar até ele sozinho. Refazemos a rolagem
-      // aqui, agora que a seção voltou a ter layout.
+      // Enquanto o documento estava aberto, o alvo do hash ficou com
+      // display:none e o navegador não conseguiu rolar até ele sozinho.
+      // Refazemos a rolagem aqui, agora que a seção voltou a ter layout.
       if (estavaAberto) {
         var alvo = document.getElementById(location.hash.slice(1));
-        if (alvo) alvo.scrollIntoView();
+        if (alvo) alvo.scrollIntoView({ behavior: "instant" });
       }
     }
   }
 
-  window.addEventListener("hashchange", sincronizarManual);
+  window.addEventListener("hashchange", sincronizarDocumento);
 
   // A barra do manual (sticky) precisa encostar exatamente embaixo do
   // cabeçalho fixo. A altura do cabeçalho varia (a nav quebra linha em
@@ -419,8 +431,13 @@
     var D = C.designSystem;
     set("designSystem",
       cabeca(D) +
-      '<div class="cartao">' +
-        "<p>" + esc(t(D.previsao)) + "</p>" +
+      '<div class="cartao cartao--destaque">' +
+        '<p class="cartao__titulo">' + esc(t(D.cartaoTitulo)) + "</p>" +
+        '<p class="cartao__meta">' + esc(t(D.cartaoMeta)) + "</p>" +
+        "<p>" + esc(t(D.cartaoTexto)) + "</p>" +
+        '<div class="acoes">' +
+          '<a class="botao botao--primario" href="#design-system-completo">' + esc(t(C.ui.verDesignSystem)) + "</a>" +
+        "</div>" +
       "</div>"
     );
   }
@@ -522,6 +539,8 @@
     // preso na seção anterior. Ouvir "scroll" recalcula a cada quadro e
     // sempre converge para a posição final correta.
     function secaoAtiva() {
+      var aberto = DOCUMENTOS[location.hash.slice(1)];
+      if (aberto) return aberto.voltar;
       var linha = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--topo-altura")) + 1;
       var atual = null;
       for (var i = 0; i < SECOES.length; i++) {
@@ -581,7 +600,6 @@
     renderTipografia();
     renderParceiros();
     renderManual();
-    renderManualViewer();
     renderDesignSystem();
     renderGovernanca();
     renderRodape();
@@ -597,7 +615,7 @@
       history.replaceState(null, "", url);
       render();
       observarSecoes();
-      sincronizarManual();
+      sincronizarDocumento();
     });
   }
 
@@ -610,5 +628,5 @@
 
   render();
   observarSecoes();
-  sincronizarManual();
+  sincronizarDocumento();
 })();

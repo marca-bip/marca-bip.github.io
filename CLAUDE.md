@@ -9,6 +9,9 @@ Publicado por GitHub Pages direto da branch `main`.
 - `js/config.js` — **todo** o conteúdo. É o único arquivo que a mantenedora edita.
 - `js/app.js` — renderiza o config no esqueleto. Não contém conteúdo.
 - `css/style.css` — os tokens do Manual v2.0 como custom properties.
+- `design-system/` — página do Design System completo, aberta em iframe pela
+  seção de mesmo nome (como o manual). `config.js` tem o conteúdo e os tokens
+  espelhados do Figma; `app.js` renderiza; `style.css` só usa os tokens.
 - `scripts/sync-assets.sh` — copia os assets-mestre do repo privado e gera
   PDF e PNG a partir dos SVGs. Os SVGs são a fonte de verdade.
 
