@@ -104,6 +104,7 @@ window.DS = {
       ["8",   { pt:"componentes", en:"components" }],
     ],
     indice: { pt:"Nesta página", en:"On this page" },
+    irParaTopo: { pt:"Voltar ao topo", en:"Back to top" },
     copiado: { pt:"Copiado", en:"Copied" },
     copiar: { pt:"Clique para copiar", en:"Click to copy" },
 

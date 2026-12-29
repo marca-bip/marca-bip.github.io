@@ -199,6 +199,19 @@
   var alvo = location.hash && document.getElementById(location.hash.slice(1));
   if (alvo) alvo.scrollIntoView();
 
+  /* ----------------------------------------------------- voltar ao topo -- */
+  var aoTopo = document.querySelector(".ao-topo");
+  aoTopo.setAttribute("aria-label", t(T.irParaTopo));
+  function mostrarAoTopo() { aoTopo.classList.toggle("ao-topo--visivel", window.scrollY > window.innerHeight); }
+  window.addEventListener("scroll", mostrarAoTopo, { passive: true });
+  window.addEventListener("resize", mostrarAoTopo);
+  aoTopo.addEventListener("click", function () {
+    window.scrollTo(0, 0);
+    // O botão vai sumir: o foco do teclado volta para o índice da página.
+    document.querySelector(".indice a").focus({ preventScroll: true });
+  });
+  mostrarAoTopo();
+
   /* --------------------------------------------------------- copiar cor -- */
   var timer;
   document.addEventListener("click", function (ev) {

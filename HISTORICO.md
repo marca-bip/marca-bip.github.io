@@ -3,6 +3,11 @@
 Registro público das mudanças no sistema de marca e neste site.
 Formato: mais recente primeiro.
 
+## 2026-12-29 — Botão "Voltar ao topo"
+
+- Um botão flutuante no canto inferior direito leva ao topo da página. Aparece
+  depois de uma tela de rolagem, na página principal e no Design System.
+
 ## 2026-12-29 — Design System publicado
 
 - A seção Design System deixa de mostrar só uma previsão: ganha texto de

@@ -584,6 +584,25 @@
     agendarAtualizacao();
   }
 
+  /* --------------------------------------------------- voltar ao topo -- */
+  // Aparece depois de uma tela de rolagem. Com um documento aberto, a página
+  // não rola, então o botão some sozinho.
+  var aoTopo = $("aoTopo");
+  if (aoTopo) {
+    var mostrarAoTopo = function () {
+      aoTopo.classList.toggle("ao-topo--visivel", window.scrollY > window.innerHeight);
+    };
+    window.addEventListener("scroll", mostrarAoTopo, { passive: true });
+    window.addEventListener("resize", mostrarAoTopo);
+    window.addEventListener("hashchange", mostrarAoTopo);
+    aoTopo.addEventListener("click", function () {
+      window.scrollTo(0, 0);
+      // O botão vai sumir: o foco do teclado sobe junto, para não se perder.
+      document.querySelector(".topo__marca").focus({ preventScroll: true });
+    });
+    mostrarAoTopo();
+  }
+
   /* ------------------------------------------------------------ montar -- */
   function render() {
     document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
@@ -593,6 +612,7 @@
       btn.textContent = t(C.ui.trocarIdioma);
       btn.setAttribute("lang", lang === "pt" ? "en" : "pt-BR");
     }
+    if ($("aoTopo")) $("aoTopo").setAttribute("aria-label", t(C.ui.irParaTopo));
     renderNav();
     renderHero();
     renderLogotipo();
