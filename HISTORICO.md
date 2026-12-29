@@ -3,6 +3,12 @@
 Registro público das mudanças no sistema de marca e neste site.
 Formato: mais recente primeiro.
 
+## 2026-12-29 — Manual em inglês na grafia americana
+
+- O Manual da Marca em inglês, na página e no PDF, passa para a grafia
+  americana ("color", "center", "programs"). As regras e o layout não mudaram.
+- Corrigida uma palavra em português na página 22 (filme e vídeo).
+
 ## 2026-12-29 — Inglês americano
 
 - Os textos em inglês da página principal passam para a grafia americana
