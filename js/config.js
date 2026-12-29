@@ -502,7 +502,7 @@ window.CONFIG = {
      9. Governança e contato
      --------------------------------------------------------------------- */
   governanca: {
-    estado: "em-revisao",
+    estado: "", // vazio = seção sem selo
     atualizadoEm: "2026-07-24",
     titulo: { pt: "Governança e contato", en: "Governance and contact" },
     email: "bip@bndes.gov.br",
