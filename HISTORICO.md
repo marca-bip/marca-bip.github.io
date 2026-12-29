@@ -11,7 +11,7 @@ Formato: mais recente primeiro.
 - A página completa abre dentro do próprio site, em português e inglês, e
   documenta a biblioteca do Figma: cores, tipografia, espaço e forma,
   8 componentes e medidas de contraste.
-- Estado da seção: em revisão.
+- Estado da seção: aprovado.
 
 ## 2026-09-18 — Governança das foundations visuais
 

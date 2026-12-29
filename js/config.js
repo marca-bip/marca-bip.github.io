@@ -479,7 +479,7 @@ window.CONFIG = {
      --------------------------------------------------------------------- */
   // O conteúdo da página completa fica em design-system/config.js.
   designSystem: {
-    estado: "em-revisao",
+    estado: "aprovado",
     atualizadoEm: "2026-12-29",
     titulo: { pt: "Design System", en: "Design System" },
     descricao: {
